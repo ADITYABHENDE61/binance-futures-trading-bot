@@ -38,7 +38,7 @@ logs/
 
 ```bash
 # If from git
-git clone <repository-url>
+git clone https://github.com/ADITYABHENDE61/binance-futures-trading-bot
 cd trading_bot
 
 # Or unzip the provided folder
